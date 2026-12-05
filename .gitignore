@@ -1,0 +1,4 @@
+ravdess_dataset/
+.ipynb_checkpoints/
+.venv/
+cnn_model_graph.png

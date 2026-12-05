@@ -1,0 +1,10 @@
+jupyterlab
+librosa
+matplotlib
+numpy
+optuna
+pandas
+scikit-learn
+seaborn
+torch
+torchviz
